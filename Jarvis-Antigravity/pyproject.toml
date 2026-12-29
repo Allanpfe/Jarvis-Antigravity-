@@ -1,0 +1,17 @@
+[project]
+name = "jarvis-standalone"
+version = "1.0.0"
+description = "Standalone portable J.A.R.V.I.S. voice & desktop assistant for Google Antigravity (agy CLI)"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "openwakeword>=0.6.0",
+    "onnxruntime>=1.19.0",
+    "faster-whisper>=1.1.0",
+    "sounddevice>=0.5.0",
+    "numpy>=1.26.0,<2.0.0",
+    "edge-tts>=6.1.12",
+    "pystray>=0.19.5",
+    "pillow>=10.4.0",
+    "av>=12.0.0",
+    "requests>=2.31.0",
+]
